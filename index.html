@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Porfolio</title>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <!-- Boxicons library for icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <!-- Main JavaScript file -->
+  <script src="portfolio.js"></script>
+
+  <!-- Typed.js library (typing animation) -->
+  <script src="https://unpkg.com/typed.js@2.0.12/dist/typed.min.js"></script>
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--header-->
+  <header class="header">
+    <a href="#" class="logo"></a>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">about</a>
+      <a href="#skill">skill</a>
+      <a href="#project">project </a>
+      <a href="#certificate">certificate</a>
+    </nav>
+
+  </header>
+  <!--home-->
+  <button id="topBtn">↑</button>
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello Its Me</h3>
+      <h1>Mubashra Muhammad Yousuf</h1>
+
+      <!-- Typing animation text -->
+      <h3>And I'm a Frontend Developer<span class="text"></span></h3>
+
+      <!-- Introduction paragraph -->
+      <p>
+        passionate Software Engineering student at HITM,
+        currently expanding my expertise through a Web and App Development course at SMIT.
+        I am focused on building strong technical foundations and gaining practical experience in modern web
+        technologies.
+      </p>
+
+      <div class="home-sci">
+
+        <a href="tel:+923133334068" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/in/mubashra-m-yousuf-0a1911339/" target="_blank"><i
+            class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/mubashra499" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:mubashramyousuf499@gmail.com" target="_blank"><i class="fa-brands fa-envelope"></i></a>
+
+
+      </div>
+    </div>
+    <div class="port-img">
+      <img src="img/img.jpg" alt="">
+    </div>
+  </section>
+  <!-- about section -->
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="img/img.jpg" width="auto" alt="">
+    </div>
+    <!--about text-->
+    <div class="about-text">
+      <h2>About <span>Me</span></h2>
+      <h4> Frontend Developer</h4>
+      <h4>Software Engineer student</h4>
+
+      <p>
+        I am a passionate Software Engineering student at HITMS,
+        currently learning <br> Web and App Development to strengthen my skills as a Frontend Developer.<br>
+        I enjoy building creative and responsive <br> websites and solving real-world problems through clean code.
+      </p>
+    </div>
+  </section>
+  <!--skill-->
+  <section class="skill" id="skill">
+    <h1 class="title">My Skills</h1>
+
+    <div class="skill-cards">
+      <div class="card">
+        <h2>Tools And Technology</h2>
+
+        <div class="skill-name">
+          <i class="fa-brands fa-html5"></i>
+          <span>GITHUB</span>
+          <span class="percent">60%</span>
+          <div class="bar">
+            <div class="fill html" data-width="60%" data-percent="80%"></div>
+          </div>
+
+          <span>Figma</span><i class="fa-brands fa-css"></i>
+          <span class="percent">60%</span>
+          <div class="bar">
+            <div class="fill css" data-width="70%" data-percent="60%"></div>
+          </div>
+
+          <i class="fa-brands fa-js"></i> <span>responsive design</span>
+
+          <span class="percent">40%</span>
+          <div class="bar">
+            <div class="fill js" data-width="40%" data percent="40"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 1 -->
+      <div class="card">
+        <h2>Frontend Developer</h2>
+        <p>
+          Aspiring Frontend Developer with strong fundamentals in HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="skill-name">
+          <i class="fa-brands fa-html5"></i>
+          <span>HTML</span>
+          <span class="percent">80%</span>
+          <div class="bar">
+            <div class="fill html" data-width="80%" data-percent="80%"></div>
+          </div>
+
+          <span>CSS</span><i class="fa-brands fa-css"></i>
+          <span class="percent">70%</span>
+          <div class="bar">
+            <div class="fill css" data-width="70%" data-percent="70%"></div>
+          </div>
+
+          <i class="fa-brands fa-js"></i> <span>JavaScript</span>
+
+          <span class="percent">40%</span>
+          <div class="bar">
+            <div class="fill js" data-width="40%" data percent="40"></div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="card">
+        <h2>Software Engineer</h2>
+        <p>
+          Software Engineering student passionate about building scalable and efficient applications.
+        </p>
+
+        <div class="skill-name">
+          <span>Problem Solving</span>
+          <span class="percent">70%</span>
+          <div class="bar">
+            <div class="fill ps" data-width="70%" data-percent="70%"></div>
+          </div>
+
+          <i class="fa-brands fa-java"></i><span>Java OOP</span>
+          <span class="percent">80%</span>
+          <div class="bar">
+            <div class="fill java" data-width="70%" data-percent="70%"></div>
+          </div>
+
+          <i class="fa-brands fa-github"></i> <span>GitHub</span>
+          <span class="percent">50%</span>
+          <div class="bar">
+            <div class="fill gitHub" data-width="70%" data-percent="70%"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+ <section class="sports">
+  <h2>Sports & Activities</h2>
+
+  <div class="sports-container">
+
+    <!-- Karate -->
+    <div class="card">
+      <h3>🥋 Karate</h3>
+
+      <div class="medal">
+        <i class='bx bxs-medal bronze'></i>
+        <p>Bronze Medalist</p>
+      </div>
+
+      <span>Sindh Beach Games</span>
+    </div>
+
+    <!-- Archery -->
+    <div class="card">
+      <h3>🏹 Archery</h3>
+
+      <div class="medal">
+        <i class='bx bxs-medal silver'></i>
+        <p>Silver Medalist</p>
+      </div>
+
+      <span>Sindh Games</span>
+    </div>
+
+  </div>
+</section>
+  <section class="project" id="project">
+    <div class="container">
+      <h1 class="sub-title" style="color: aliceblue;">My Project</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="img/halloween.png" alt="">
+          <div class="layer">
+            <h3>Halloween website </h3>
+            <p>“This project is a Halloween-themed responsive website developed using HTML, CSS, and JavaScript. It
+              demonstrates skills in UI design, animations, and user interaction with a festive and engaging layout.”
+              View my project.
+            </p>
+            <a href="https://mubashra499.github.io/website-halloween/" target="_blank"><i
+                class='bx bx-link-external'></i></a>
+          </div>
+
+        </div>
+        <div class="work">
+          <img src="img/Screenshot 2026-03-27 225929.png" alt="">
+          <div class="layer">
+            <h3>Halloween website </h3>
+            <p>“This project is a Halloween-themed responsive website developed using HTML, CSS, and JavaScript. It
+              demonstrates skills in UI design, animations, and user interaction with a festive and engaging layout.”
+              View my project.
+            </p>
+            <a href="http://127.0.0.1:3000/checkresult.html" target="_blank"><i class='bx bx-link-external'></i></a>
+          </div>
+
+        </div>
+        <div class="work">
+          <img src="img/creistmas.png" alt="">
+          <div class="layer">
+            <h3>Christmas website </h3>
+            <p>
+              A festive Christmas website featuring creative design, smooth animations, and responsive layout using
+              HTML, CSS, and JavaScript.
+              View my project.</p>
+            </p>
+            <a href="https://mubashra499.github.io/Christmas-Website/" target="_blank"><i
+                class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img
+            src="https://thumbs.dreamstime.com/b/cup-hot-coffee-beans-brown-background-long-photo-banner-website-header-design-copy-space-cafe-menu-concept-idea-302800479.jpg"
+            alt="">
+          <div class="layer">
+            <h3>Coffee website </h3>
+            <p>
+              A modern coffee shop website with clean UI, stylish layout, and responsive design built using HTML and
+              CSS.
+              View my project.</p>
+            </p>
+            <a href="https://mubashra499.github.io/Coffee-Website/" target="_blank">
+
+              <i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+      </h1>
+    </div>
+
+
+  </section>
+  <div class="contact">
+    <div class="container">
+      <div class="row">
+
+        <!-- Left side: Contact info -->
+        <div class="contact-left">
+          <h1 class="sub-title" style="color: aliceblue;">Contact Me</h1>
+
+          <!-- Email -->
+          <p><i class='bx bx-envelope'></i>
+            <a href="mailto:mubashramyousuf499@gmail.com">mubashramyousuf499@gmail.com</a>
+          </p>
+
+          <!-- Phone -->
+          <p><i class='bx bx-phone'></i>
+            <a href="tel:+923133334068">+92 313 3344068</a>
+          </p>
+
+          <!-- Social Icons -->
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/mubashra-m-yousuf-0a1911339/" target="_blank">
+              <i class='bx bxl-linkedin'></i>
+            </a>
+            <a href="https://github.com/mubashra499" target="_blank">
+              <i class='bx bxl-github'></i>
+            </a>
+            <a href="https://wa.me/923133334068" target="_blank">
+              <i class='bx bxl-whatsapp'></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right side: Contact Form -->
+        <div class="contact-right">
+          <form>
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Left -->
+      <div class="footer-left">
+        <h2>Mubashra Muhammad Yousuf</h2>
+        <p>Turning your vision into reality with clean, efficient, scalable code.</p>
+
+        <div class="info-box">
+          <i class='bx bx-envelope'></i>
+          <span>mubashramyousuf499@gmail.com</span>
+        </div>
+
+        <div class="info-box">
+          <i class='bx bx-map'></i>
+          <span>Hyderabad, Pakistan</span>
+        </div>
+
+        <div class="info-box">
+          <i class='bx bx-phone'></i>
+          <span>03133344068</span>
+        </div>
+      </div>
+
+      <!-- Middle -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Skills</li>
+          <li>Projects</li>
+          <li>Services</li>
+          <li>Testimonials</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <!-- Right -->
+      <div class="footer-right">
+        <h3>Connect with Me</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <div class="social-icons">
+          <a href="https://github.com/mubashra499" target="_blank">
+            <i class='bx bxl-github'></i></a>
+          <a href="https://www.linkedin.com/in/mubashra-m-yousuf-0a1911339/" target="_blank">
+            <i class='bx bxl-linkedin'></i></a>
+          <a href="https://wa.me/923133334068" target="_blank">
+            <i class='bx bxl-whatsapp'></i>
+            <a href="mailto:mubashramyousuf499@gmail.com" target="_blank"><i class="fa-brands fa-envelope"></i></a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <p>© 2026 Mubashra. All Right Reserved</p>
+      <p>Built with ❤️ using HTML,CSS & js</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
